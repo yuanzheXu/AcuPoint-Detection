@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Detection-paradigm models: localisation rate (fraction of visible acupoints for which a detection is produced), PCK@0.05 and NME.}
+\label{tab:detect}
+\begin{tabular}{llccc}
+\toprule
+Dataset & Model & Det. rate & PCK@0.05 & NME \\
+\midrule
+ear & Faster R-CNN & \underline{0.938} & \textbf{0.8602} & 0.0798 \\
+ear & YOLO11-pose & \textbf{1.000} & 0.6789 & \textbf{0.0646} \\
+ear & YOLOv5u & 0.835 & \underline{0.7534} & 0.1686 \\
+ear & YOLOv8-pose & \textbf{1.000} & 0.6874 & \underline{0.0723} \\
+face & Faster R-CNN & \underline{0.998} & \textbf{0.8267} & \textbf{0.0618} \\
+face & YOLO11-pose & \textbf{1.000} & 0.3439 & 0.0910 \\
+face & YOLOv5u & 0.936 & \underline{0.7070} & 0.1291 \\
+face & YOLOv8-pose & \textbf{1.000} & 0.5132 & \underline{0.0808} \\
+hand & Faster R-CNN & 0.939 & 0.8638 & 0.0721 \\
+hand & YOLO11-pose & \underline{0.999} & \textbf{0.9170} & \textbf{0.0286} \\
+hand & YOLOv5u & 0.916 & \underline{0.8894} & 0.0850 \\
+hand & YOLOv8-pose & \textbf{1.000} & 0.8696 & \underline{0.0304} \\
+\bottomrule
+\end{tabular}
+\end{table}

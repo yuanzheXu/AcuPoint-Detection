@@ -1,0 +1,56 @@
+<mujoco model="MuJoCo Model">
+  <compiler angle="radian" meshdir="Y:\acupoint_rl\assets"/>
+
+  <asset>
+    <mesh name="world_base" content_type="model/stl" file="cad_arm/world_base.stl"/>
+    <mesh name="l1_dummy_j1" content_type="model/stl" file="cad_arm/l1_dummy_j1.stl"/>
+    <mesh name="l2_dummy_j2_j3" content_type="model/stl" file="cad_arm/l2_dummy_j2_j3.stl"/>
+    <mesh name="l3_dummy_j4" content_type="model/stl" file="cad_arm/l3_dummy_j4.stl"/>
+    <mesh name="l4_dummy_j5" content_type="model/stl" file="cad_arm/l4_dummy_j5.stl"/>
+    <mesh name="l5_dummy_j6" content_type="model/stl" file="cad_arm/l5_dummy_j6.stl"/>
+  </asset>
+
+  <worldbody>
+    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.18 0.18 0.2 1" mesh="world_base"/>
+    <body name="j1" pos="-0.0063 0.009 0.08">
+      <joint name="joint_j1" range="-3.14 3.3"/>
+      <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+      <body name="l1">
+        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l1_dummy_j1"/>
+        <body name="j2" pos="-0.016 0.0099 0.024">
+          <joint name="joint_j2" range="-2.97 2.97" axis="1 0 0"/>
+          <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+          <body name="l2">
+            <geom pos="-7.97973e-17 -5.55112e-17 -2.35922e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l2_dummy_j2_j3"/>
+            <body name="j3" pos="0.0465 0.0131 0.1535">
+              <joint name="joint_j3" range="-1.31 1.68" axis="1 0 0"/>
+              <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+              <body name="l3">
+                <geom type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l3_dummy_j4"/>
+                <body name="j4" pos="-0.0242 -0.0088 0.0497">
+                  <joint name="joint_j4" range="0 3.14" axis="0 -1 0"/>
+                  <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+                  <body name="l4">
+                    <geom pos="5.37764e-17 -5.27356e-16 1.49078e-19" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l4_dummy_j5"/>
+                    <body name="j5" pos="0.0071 0.1267 -0.0002">
+                      <joint name="joint_j5" range="-3.14 3.14" axis="1 0 0"/>
+                      <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+                      <body name="l5">
+                        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l5_dummy_j6"/>
+                        <body name="j6" pos="-0.0011 0.0501 0">
+                          <joint name="joint_j6" range="-1.75 2.09" axis="0 -1 0"/>
+                          <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+                          <body name="l6"/>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

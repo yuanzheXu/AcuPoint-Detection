@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Per-acupoint PCK@0.05 on Face (12 acupoints) (mean over seeds; best bold, second underlined).}
+\label{tab:face_grouped_perkp}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccccc}
+\toprule
+Model & f01 & f02 & f03 & f04 & f05 & f06 & f07 & f08 & f09 & f10 & f11 & f12 \\
+\midrule
+Hourglass & \textbf{1.000} & 0.889 & \underline{0.897} & \underline{0.889} & \underline{0.913} & \underline{0.722} & 0.698 & 0.698 & \underline{0.730} & 0.603 & 0.619 & 0.944 \\
+Faster R-CNN & 0.944 & \textbf{0.944} & \textbf{0.968} & \textbf{0.952} & \textbf{0.968} & \textbf{0.746} & 0.675 & \textbf{0.730} & 0.722 & \textbf{0.683} & \underline{0.667} & 0.921 \\
+Swin-T & \underline{0.992} & 0.841 & \underline{0.897} & 0.841 & 0.905 & 0.714 & 0.651 & 0.643 & \textbf{0.778} & 0.603 & \textbf{0.714} & \underline{0.960} \\
+HRNet-W32 & \textbf{1.000} & 0.825 & 0.857 & 0.833 & 0.897 & 0.651 & \textbf{0.762} & 0.524 & 0.714 & 0.611 & 0.571 & \textbf{0.992} \\
+ViTPose-S & \textbf{1.000} & 0.794 & 0.865 & 0.794 & 0.841 & 0.683 & \underline{0.722} & \underline{0.722} & 0.722 & \underline{0.643} & 0.619 & \underline{0.960} \\
+SimpleBaseline-R50 & \textbf{1.000} & 0.794 & 0.889 & 0.817 & 0.889 & 0.675 & 0.587 & 0.508 & 0.643 & 0.508 & 0.556 & 0.944 \\
+SimCC-R50 & 0.984 & 0.722 & 0.738 & 0.651 & 0.651 & 0.579 & 0.651 & 0.659 & \underline{0.730} & 0.571 & 0.619 & 0.833 \\
+SAN-R50 & \textbf{1.000} & \underline{0.913} & 0.683 & 0.865 & \underline{0.913} & \textbf{0.746} & 0.667 & 0.675 & 0.579 & 0.524 & 0.532 & 0.944 \\
+YOLOv5u & 0.968 & 0.675 & 0.786 & 0.738 & 0.754 & 0.587 & 0.437 & 0.635 & \underline{0.730} & 0.587 & 0.627 & \underline{0.960} \\
+RTMPose-S & 0.865 & 0.437 & 0.587 & 0.540 & 0.683 & 0.579 & 0.571 & 0.349 & 0.579 & 0.484 & 0.532 & 0.714 \\
+CPM & 0.913 & 0.833 & 0.754 & 0.817 & 0.770 & 0.508 & 0.452 & 0.460 & 0.437 & 0.484 & 0.492 & 0.905 \\
+YOLOv8-pose & 0.952 & 0.563 & 0.675 & 0.754 & 0.802 & 0.214 & 0.254 & 0.349 & 0.381 & 0.198 & 0.206 & 0.810 \\
+PIPNet-R18 & 0.889 & 0.484 & 0.429 & 0.706 & 0.675 & 0.214 & 0.190 & 0.278 & 0.167 & 0.167 & 0.143 & 0.754 \\
+ConvNeXtV2-T & 0.683 & 0.349 & 0.222 & 0.778 & 0.373 & 0.595 & 0.381 & 0.206 & 0.325 & 0.373 & 0.389 & 0.667 \\
+YOLO11-pose & 0.952 & 0.254 & 0.357 & 0.635 & 0.397 & 0.040 & 0.119 & 0.087 & 0.063 & 0.119 & 0.286 & 0.817 \\
+Pixel-Linear & 0.754 & 0.452 & 0.310 & 0.643 & 0.468 & 0.135 & 0.143 & 0.167 & 0.206 & 0.048 & 0.095 & 0.460 \\
+\bottomrule
+\end{tabular}}
+\end{table}

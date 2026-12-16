@@ -1,0 +1,359 @@
+\documentclass{article}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[margin=1in]{geometry}
+\begin{document}
+Tables for the acupoint benchmark. Best bold, second underlined.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Test-set performance on Hand (5 acupoints) — strict cross-session split (held-out visual cluster) (mean over seeds; best in \textbf{bold}, second \underline{underlined}).}
+\label{tab:hand_strict_main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & NME$\downarrow$ & PCK@0.01$\uparrow$ & PCK@0.02$\uparrow$ & PCK@0.05$\uparrow$ & PCK@0.10$\uparrow$ & AUC$\uparrow$ & Fail@0.1$\downarrow$ & Avg. rank \\
+\midrule
+YOLO11-pose & 0.1490$\pm$0.0348 & 0.0403 & \textbf{0.1437} & \textbf{0.4916}$\pm$0.0195 & \textbf{0.7472} & \textbf{0.4358} & \textbf{0.2528} & 1.75 \\
+Swin-T & \textbf{0.1096}$\pm$0.0107 & 0.0278 & 0.0934 & 0.3298$\pm$0.0516 & 0.5872 & 0.3038 & 0.4128 & 2.75 \\
+YOLOv8-pose & 0.1900$\pm$0.0234 & 0.0307 & \underline{0.1091} & \underline{0.4674}$\pm$0.0087 & \underline{0.7269} & \underline{0.4087} & \underline{0.2731} & 3.50 \\
+ViTPose-S & \underline{0.1310}$\pm$0.0176 & 0.0232 & 0.0831 & 0.3077$\pm$0.0604 & 0.5455 & 0.2847 & 0.4545 & 3.75 \\
+SimpleBaseline-R50 & 0.1494$\pm$0.0206 & 0.0118 & 0.0467 & 0.2396$\pm$0.0711 & 0.5137 & 0.2373 & 0.4863 & 5.75 \\
+ConvNeXtV2-T & 0.2355$\pm$0.1272 & 0.0225 & 0.0663 & 0.2346$\pm$0.1386 & 0.4089 & 0.2179 & 0.5911 & 7.00 \\
+SAN-R50 & 0.1690$\pm$0.0378 & 0.0093 & 0.0406 & 0.2053$\pm$0.0274 & 0.4635 & 0.2096 & 0.5365 & 7.50 \\
+PIPNet-R18 & 0.1412$\pm$0.0085 & 0.0082 & 0.0307 & 0.1597$\pm$0.0145 & 0.4143 & 0.1736 & 0.5857 & 8.00 \\
+YOLOv5u & 1.1121$\pm$0.0139 & \textbf{0.0439} & \underline{0.1091} & 0.1982$\pm$0.0081 & 0.2053 & 0.1617 & 0.7947 & 8.75 \\
+HRNet-W32 & 0.3809$\pm$0.0890 & 0.0132 & 0.0435 & 0.1487$\pm$0.0279 & 0.2656 & 0.1393 & 0.7344 & 10.50 \\
+SimCC-R50 & 0.1926$\pm$0.0203 & 0.0064 & 0.0250 & 0.1323$\pm$0.0125 & 0.3276 & 0.1399 & 0.6724 & 10.75 \\
+Faster R-CNN & 1.0143$\pm$0.1081 & \underline{0.0410} & 0.0766 & 0.1237$\pm$0.0306 & 0.1658 & 0.1124 & 0.8342 & 11.25 \\
+Hourglass & 0.4525$\pm$0.0975 & 0.0089 & 0.0332 & 0.1144$\pm$0.0328 & 0.2004 & 0.1062 & 0.7996 & 12.75 \\
+CPM & 0.3321$\pm$0.0291 & 0.0078 & 0.0267 & 0.1116$\pm$0.0050 & 0.2406 & 0.1113 & 0.7594 & 12.75 \\
+RTMPose-S & 0.2878$\pm$0.0421 & 0.0025 & 0.0121 & 0.0791$\pm$0.0159 & 0.2157 & 0.0869 & 0.7843 & 13.75 \\
+Pixel-Linear & 0.6290$\pm$0.0291 & 0.0000 & 0.0004 & 0.0046$\pm$0.0035 & 0.0299 & 0.0083 & 0.9701 & 15.50 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Per-acupoint PCK@0.05 on Hand (5 acupoints) (strict cross-session) (mean over seeds; best bold, second underlined).}
+\label{tab:hand_strict_perkp}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Model & TE3 & LI4 & LI5 & LU10 & HT7 \\
+\midrule
+YOLO11-pose & \textbf{0.474} & \underline{0.398} & \underline{0.441} & \textbf{0.577} & \underline{0.539} \\
+Swin-T & 0.220 & 0.177 & 0.351 & 0.463 & 0.392 \\
+YOLOv8-pose & \underline{0.452} & \textbf{0.411} & \textbf{0.442} & 0.469 & \textbf{0.543} \\
+ViTPose-S & 0.222 & 0.119 & 0.326 & \underline{0.491} & 0.332 \\
+SimpleBaseline-R50 & 0.212 & 0.154 & 0.335 & 0.265 & 0.227 \\
+ConvNeXtV2-T & 0.267 & 0.177 & 0.298 & 0.183 & 0.254 \\
+SAN-R50 & 0.191 & 0.142 & 0.238 & 0.275 & 0.172 \\
+PIPNet-R18 & 0.211 & 0.090 & 0.212 & 0.150 & 0.142 \\
+YOLOv5u & 0.183 & 0.055 & 0.248 & 0.294 & 0.191 \\
+HRNet-W32 & 0.125 & 0.107 & 0.288 & 0.156 & 0.081 \\
+SimCC-R50 & 0.191 & 0.150 & 0.160 & 0.093 & 0.087 \\
+Faster R-CNN & 0.111 & 0.152 & 0.035 & 0.104 & 0.202 \\
+Hourglass & 0.129 & 0.090 & 0.212 & 0.101 & 0.057 \\
+CPM & 0.156 & 0.086 & 0.135 & 0.104 & 0.085 \\
+RTMPose-S & 0.152 & 0.041 & 0.129 & 0.068 & 0.022 \\
+Pixel-Linear & 0.010 & 0.004 & 0.004 & 0.003 & 0.003 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Test-set performance on Hand (5 acupoints) (mean over seeds; best in \textbf{bold}, second \underline{underlined}).}
+\label{tab:hand_grouped_main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & NME$\downarrow$ & PCK@0.01$\uparrow$ & PCK@0.02$\uparrow$ & PCK@0.05$\uparrow$ & PCK@0.10$\uparrow$ & AUC$\uparrow$ & Fail@0.1$\downarrow$ & Avg. rank \\
+\midrule
+ConvNeXtV2-T & \textbf{0.0174}$\pm$0.0009 & 0.3310 & \underline{0.6876} & \underline{0.9802}$\pm$0.0082 & \textbf{0.9969} & \textbf{0.8306} & \textbf{0.0031} & 1.50 \\
+ViTPose-S & 0.0182$\pm$0.0018 & 0.3360 & \textbf{0.6973} & 0.9705$\pm$0.0161 & 0.9926 & \underline{0.8261} & 0.0074 & 2.25 \\
+Swin-T & \underline{0.0181}$\pm$0.0002 & 0.3174 & 0.6682 & \textbf{0.9814}$\pm$0.0029 & \textbf{0.9969} & 0.8246 & \textbf{0.0031} & 2.25 \\
+Hourglass & 0.0220$\pm$0.0023 & 0.2825 & 0.6065 & 0.9453$\pm$0.0144 & 0.9876 & 0.7946 & 0.0124 & 5.00 \\
+SimpleBaseline-R50 & 0.0240$\pm$0.0018 & 0.2072 & 0.5320 & 0.9550$\pm$0.0097 & 0.9829 & 0.7789 & 0.0171 & 6.25 \\
+HRNet-W32 & 0.0245$\pm$0.0019 & 0.2945 & 0.5945 & 0.9375$\pm$0.0033 & 0.9748 & 0.7824 & 0.0252 & 6.25 \\
+SAN-R50 & 0.0252$\pm$0.0032 & 0.2258 & 0.5549 & 0.9492$\pm$0.0195 & 0.9790 & 0.7790 & 0.0210 & 6.50 \\
+YOLOv5u & 0.0850$\pm$0.0046 & \textbf{0.3721} & 0.6473 & 0.8894$\pm$0.0062 & 0.9100 & 0.7632 & 0.0900 & 9.25 \\
+PIPNet-R18 & 0.0265$\pm$0.0009 & 0.1607 & 0.4672 & 0.9115$\pm$0.0069 & 0.9880 & 0.7431 & 0.0120 & 9.25 \\
+Faster R-CNN & 0.0721$\pm$0.0131 & \underline{0.3407} & 0.6364 & 0.8638$\pm$0.0172 & 0.8952 & 0.7456 & 0.1048 & 10.00 \\
+YOLO11-pose & 0.0286$\pm$0.0027 & 0.1075 & 0.3551 & 0.9170$\pm$0.0309 & 0.9946 & 0.7222 & 0.0054 & 10.00 \\
+YOLOv8-pose & 0.0304$\pm$0.0044 & 0.1145 & 0.3353 & 0.8696$\pm$0.0670 & \underline{0.9957} & 0.7001 & \underline{0.0043} & 11.50 \\
+SimCC-R50 & 0.0365$\pm$0.0031 & 0.0869 & 0.3042 & 0.8180$\pm$0.0541 & 0.9577 & 0.6607 & 0.0423 & 12.75 \\
+CPM & 0.0646$\pm$0.0071 & 0.1940 & 0.4253 & 0.7346$\pm$0.0346 & 0.8475 & 0.6277 & 0.1525 & 13.50 \\
+RTMPose-S & 0.0413$\pm$0.0046 & 0.0951 & 0.3023 & 0.7916$\pm$0.0542 & 0.9399 & 0.6451 & 0.0601 & 13.75 \\
+Pixel-Linear & 0.2215$\pm$0.0017 & 0.0027 & 0.0054 & 0.0287$\pm$0.0071 & 0.1246 & 0.0404 & 0.8754 & 16.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Per-acupoint PCK@0.05 on Hand (5 acupoints) (mean over seeds; best bold, second underlined).}
+\label{tab:hand_grouped_perkp}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Model & TE3 & LI4 & LI5 & LU10 & HT7 \\
+\midrule
+ConvNeXtV2-T & 0.974 & \textbf{0.979} & \underline{0.991} & 0.970 & \underline{0.988} \\
+ViTPose-S & 0.968 & 0.945 & \textbf{0.992} & \underline{0.980} & 0.967 \\
+Swin-T & 0.977 & 0.960 & \textbf{0.992} & \textbf{0.984} & \textbf{0.994} \\
+Hourglass & 0.945 & 0.917 & 0.966 & 0.959 & 0.939 \\
+SimpleBaseline-R50 & \textbf{0.991} & 0.957 & 0.972 & 0.943 & 0.909 \\
+HRNet-W32 & 0.972 & 0.942 & 0.987 & 0.904 & 0.876 \\
+SAN-R50 & \underline{0.979} & \underline{0.962} & 0.959 & 0.927 & 0.915 \\
+YOLOv5u & 0.819 & 0.917 & 0.829 & 0.937 & 0.953 \\
+PIPNet-R18 & 0.938 & 0.887 & 0.942 & 0.902 & 0.886 \\
+Faster R-CNN & 0.906 & 0.919 & 0.831 & 0.770 & 0.888 \\
+YOLO11-pose & 0.896 & 0.898 & 0.911 & 0.943 & 0.939 \\
+YOLOv8-pose & 0.906 & 0.810 & 0.853 & 0.882 & 0.900 \\
+SimCC-R50 & 0.896 & 0.810 & 0.827 & 0.886 & 0.665 \\
+CPM & 0.670 & 0.733 & 0.787 & 0.780 & 0.703 \\
+RTMPose-S & 0.902 & 0.795 & 0.832 & 0.839 & 0.577 \\
+Pixel-Linear & 0.064 & 0.019 & 0.038 & 0.004 & 0.016 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Model size and single-image latency on one V100 (batch 32 for keypoint models; detector/pose latency is per image). Best bold, second underlined.}
+\label{tab:efficiency}
+\begin{tabular}{lcc}
+\toprule
+Model & Params (M)$\downarrow$ & Latency (ms)$\downarrow$ \\
+\midrule
+ConvNeXtV2-T & 33.11 & 1.769 \\
+ViTPose-S & 24.65 & 1.222 \\
+Swin-T & 32.76 & 1.645 \\
+Hourglass & 1.34 & 0.304 \\
+SimpleBaseline-R50 & 34.00 & 1.238 \\
+HRNet-W32 & 9.01 & 0.868 \\
+SAN-R50 & 34.00 & 1.232 \\
+YOLOv5u & 2.64 & 9.402 \\
+PIPNet-R18 & 15.37 & 0.543 \\
+Faster R-CNN & 43.28 & 65.956 \\
+YOLO11-pose & 2.66 & 11.613 \\
+YOLOv8-pose & 3.08 & 9.530 \\
+SimCC-R50 & 34.52 & 0.906 \\
+CPM & \underline{0.86} & 0.316 \\
+RTMPose-S & 4.40 & \underline{0.146} \\
+Pixel-Linear & \textbf{0.01} & \textbf{0.004} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{PCK@0.05 by hand side (dorsum vs palm), seed-mean; best bold, second underlined.}
+\label{tab:hand_side}
+\begin{tabular}{lcc}
+\toprule
+Model & Dorsum & Palm \\
+\midrule
+Swin-T & \underline{0.9768} & \textbf{0.9888} \\
+ConvNeXtV2-T & \textbf{0.9812} & \underline{0.9787} \\
+ViTPose-S & 0.9686 & 0.9736 \\
+SimpleBaseline-R50 & 0.9730 & 0.9258 \\
+Hourglass & 0.9429 & 0.9492 \\
+SAN-R50 & 0.9667 & 0.9207 \\
+HRNet-W32 & 0.9667 & 0.8902 \\
+YOLO11-pose & 0.9021 & 0.9411 \\
+PIPNet-R18 & 0.9222 & 0.8943 \\
+YOLOv5u & 0.8550 & 0.9451 \\
+YOLOv8-pose & 0.8562 & 0.8913 \\
+Faster R-CNN & 0.8851 & 0.8293 \\
+SimCC-R50 & 0.8443 & 0.7754 \\
+RTMPose-S & 0.8431 & 0.7083 \\
+CPM & 0.7301 & 0.7419 \\
+Pixel-Linear & 0.0402 & 0.0102 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Test-set performance on Face (12 acupoints) (mean over seeds; best in \textbf{bold}, second \underline{underlined}).}
+\label{tab:face_grouped_main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & NME$\downarrow$ & PCK@0.01$\uparrow$ & PCK@0.02$\uparrow$ & PCK@0.05$\uparrow$ & PCK@0.10$\uparrow$ & AUC$\uparrow$ & Fail@0.1$\downarrow$ & Avg. rank \\
+\midrule
+Hourglass & \textbf{0.0517}$\pm$0.0063 & 0.1620 & 0.4689 & \underline{0.8003}$\pm$0.0374 & \underline{0.8393} & \underline{0.6618} & \underline{0.1607} & 2.00 \\
+Faster R-CNN & 0.0618$\pm$0.0048 & \textbf{0.3056} & \textbf{0.6634} & \textbf{0.8267}$\pm$0.0067 & 0.8386 & \textbf{0.7168} & 0.1614 & 2.25 \\
+Swin-T & \underline{0.0518}$\pm$0.0028 & 0.1448 & 0.3981 & 0.7950$\pm$0.0294 & \textbf{0.8505} & 0.6429 & \textbf{0.1495} & 3.25 \\
+HRNet-W32 & 0.0589$\pm$0.0026 & 0.1429 & 0.4015 & 0.7698$\pm$0.0043 & 0.8089 & 0.6230 & 0.1911 & 4.50 \\
+ViTPose-S & 0.0551$\pm$0.0030 & 0.1310 & 0.3763 & 0.7804$\pm$0.0288 & 0.8380 & 0.6322 & 0.1620 & 4.75 \\
+SimpleBaseline-R50 & 0.0662$\pm$0.0053 & 0.1607 & 0.3783 & 0.7341$\pm$0.0180 & 0.7817 & 0.5975 & 0.2183 & 7.25 \\
+SimCC-R50 & 0.0605$\pm$0.0033 & 0.1409 & 0.3770 & 0.6991$\pm$0.0159 & 0.8095 & 0.5841 & 0.1905 & 7.50 \\
+SAN-R50 & 0.0639$\pm$0.0034 & 0.1124 & 0.3274 & 0.7533$\pm$0.0108 & 0.8075 & 0.5981 & 0.1925 & 7.50 \\
+YOLOv5u & 0.1291$\pm$0.0158 & \underline{0.2758} & \underline{0.5694} & 0.7070$\pm$0.0468 & 0.7414 & 0.6197 & 0.2586 & 8.00 \\
+RTMPose-S & 0.0715$\pm$0.0086 & 0.0635 & 0.1984 & 0.5767$\pm$0.0374 & 0.7824 & 0.4919 & 0.2176 & 10.50 \\
+CPM & 0.0993$\pm$0.0072 & 0.1442 & 0.3631 & 0.6521$\pm$0.0279 & 0.6944 & 0.5379 & 0.3056 & 11.00 \\
+YOLOv8-pose & 0.0808$\pm$0.0090 & 0.0595 & 0.1878 & 0.5132$\pm$0.0991 & 0.7751 & 0.4554 & 0.2249 & 12.00 \\
+PIPNet-R18 & 0.0775$\pm$0.0061 & 0.0423 & 0.1310 & 0.4246$\pm$0.0234 & 0.7249 & 0.3932 & 0.2751 & 12.75 \\
+ConvNeXtV2-T & 0.0781$\pm$0.0104 & 0.0245 & 0.1058 & 0.4451$\pm$0.0440 & 0.7798 & 0.4173 & 0.2202 & 13.00 \\
+YOLO11-pose & 0.0910$\pm$0.0011 & 0.0384 & 0.1177 & 0.3439$\pm$0.0423 & 0.7586 & 0.3676 & 0.2414 & 14.50 \\
+Pixel-Linear & 0.0841$\pm$0.0018 & 0.0198 & 0.0714 & 0.3234$\pm$0.0191 & 0.6693 & 0.3159 & 0.3307 & 15.25 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Per-acupoint PCK@0.05 on Face (12 acupoints) (mean over seeds; best bold, second underlined).}
+\label{tab:face_grouped_perkp}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccccc}
+\toprule
+Model & f01 & f02 & f03 & f04 & f05 & f06 & f07 & f08 & f09 & f10 & f11 & f12 \\
+\midrule
+Hourglass & \textbf{1.000} & 0.889 & \underline{0.897} & \underline{0.889} & \underline{0.913} & \underline{0.722} & 0.698 & 0.698 & \underline{0.730} & 0.603 & 0.619 & 0.944 \\
+Faster R-CNN & 0.944 & \textbf{0.944} & \textbf{0.968} & \textbf{0.952} & \textbf{0.968} & \textbf{0.746} & 0.675 & \textbf{0.730} & 0.722 & \textbf{0.683} & \underline{0.667} & 0.921 \\
+Swin-T & \underline{0.992} & 0.841 & \underline{0.897} & 0.841 & 0.905 & 0.714 & 0.651 & 0.643 & \textbf{0.778} & 0.603 & \textbf{0.714} & \underline{0.960} \\
+HRNet-W32 & \textbf{1.000} & 0.825 & 0.857 & 0.833 & 0.897 & 0.651 & \textbf{0.762} & 0.524 & 0.714 & 0.611 & 0.571 & \textbf{0.992} \\
+ViTPose-S & \textbf{1.000} & 0.794 & 0.865 & 0.794 & 0.841 & 0.683 & \underline{0.722} & \underline{0.722} & 0.722 & \underline{0.643} & 0.619 & \underline{0.960} \\
+SimpleBaseline-R50 & \textbf{1.000} & 0.794 & 0.889 & 0.817 & 0.889 & 0.675 & 0.587 & 0.508 & 0.643 & 0.508 & 0.556 & 0.944 \\
+SimCC-R50 & 0.984 & 0.722 & 0.738 & 0.651 & 0.651 & 0.579 & 0.651 & 0.659 & \underline{0.730} & 0.571 & 0.619 & 0.833 \\
+SAN-R50 & \textbf{1.000} & \underline{0.913} & 0.683 & 0.865 & \underline{0.913} & \textbf{0.746} & 0.667 & 0.675 & 0.579 & 0.524 & 0.532 & 0.944 \\
+YOLOv5u & 0.968 & 0.675 & 0.786 & 0.738 & 0.754 & 0.587 & 0.437 & 0.635 & \underline{0.730} & 0.587 & 0.627 & \underline{0.960} \\
+RTMPose-S & 0.865 & 0.437 & 0.587 & 0.540 & 0.683 & 0.579 & 0.571 & 0.349 & 0.579 & 0.484 & 0.532 & 0.714 \\
+CPM & 0.913 & 0.833 & 0.754 & 0.817 & 0.770 & 0.508 & 0.452 & 0.460 & 0.437 & 0.484 & 0.492 & 0.905 \\
+YOLOv8-pose & 0.952 & 0.563 & 0.675 & 0.754 & 0.802 & 0.214 & 0.254 & 0.349 & 0.381 & 0.198 & 0.206 & 0.810 \\
+PIPNet-R18 & 0.889 & 0.484 & 0.429 & 0.706 & 0.675 & 0.214 & 0.190 & 0.278 & 0.167 & 0.167 & 0.143 & 0.754 \\
+ConvNeXtV2-T & 0.683 & 0.349 & 0.222 & 0.778 & 0.373 & 0.595 & 0.381 & 0.206 & 0.325 & 0.373 & 0.389 & 0.667 \\
+YOLO11-pose & 0.952 & 0.254 & 0.357 & 0.635 & 0.397 & 0.040 & 0.119 & 0.087 & 0.063 & 0.119 & 0.286 & 0.817 \\
+Pixel-Linear & 0.754 & 0.452 & 0.310 & 0.643 & 0.468 & 0.135 & 0.143 & 0.167 & 0.206 & 0.048 & 0.095 & 0.460 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Test-set performance on Ear (13 acupoints) (mean over seeds; best in \textbf{bold}, second \underline{underlined}).}
+\label{tab:ear_grouped_main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & NME$\downarrow$ & PCK@0.01$\uparrow$ & PCK@0.02$\uparrow$ & PCK@0.05$\uparrow$ & PCK@0.10$\uparrow$ & AUC$\uparrow$ & Fail@0.1$\downarrow$ & Avg. rank \\
+\midrule
+ViTPose-S & \textbf{0.0236}$\pm$0.0010 & \underline{0.1825} & \underline{0.4957} & \textbf{0.9383}$\pm$0.0060 & \underline{0.9945} & \textbf{0.7656} & \underline{0.0055} & 1.25 \\
+Swin-T & \underline{0.0248}$\pm$0.0006 & 0.1691 & 0.4560 & \underline{0.9237}$\pm$0.0048 & \textbf{0.9957} & \underline{0.7539} & \textbf{0.0043} & 2.25 \\
+ConvNeXtV2-T & 0.0267$\pm$0.0026 & 0.1630 & 0.4536 & 0.9048$\pm$0.0266 & 0.9878 & 0.7382 & 0.0122 & 3.25 \\
+SAN-R50 & 0.0271$\pm$0.0010 & 0.1398 & 0.4304 & 0.8962$\pm$0.0116 & 0.9927 & 0.7318 & 0.0073 & 4.75 \\
+Hourglass & 0.0282$\pm$0.0007 & 0.1404 & 0.4121 & 0.8974$\pm$0.0130 & 0.9847 & 0.7263 & 0.0153 & 5.50 \\
+HRNet-W32 & 0.0287$\pm$0.0011 & 0.1728 & 0.4359 & 0.8956$\pm$0.0104 & 0.9799 & 0.7304 & 0.0201 & 5.50 \\
+SimpleBaseline-R50 & 0.0288$\pm$0.0003 & 0.1288 & 0.4011 & 0.8852$\pm$0.0046 & 0.9884 & 0.7212 & 0.0116 & 7.25 \\
+Faster R-CNN & 0.0798$\pm$0.0157 & \textbf{0.2033} & \textbf{0.5098} & 0.8602$\pm$0.0112 & 0.9206 & 0.7140 & 0.0794 & 7.50 \\
+PIPNet-R18 & 0.0364$\pm$0.0017 & 0.0781 & 0.2790 & 0.7705$\pm$0.0201 & 0.9707 & 0.6453 & 0.0293 & 9.25 \\
+CPM & 0.0518$\pm$0.0055 & 0.1300 & 0.3773 & 0.7680$\pm$0.0225 & 0.9072 & 0.6439 & 0.0928 & 9.75 \\
+YOLOv5u & 0.1686$\pm$0.0189 & 0.1429 & 0.3889 & 0.7534$\pm$0.0096 & 0.8303 & 0.6255 & 0.1697 & 11.50 \\
+YOLOv8-pose & 0.0723$\pm$0.0232 & 0.0611 & 0.2027 & 0.6874$\pm$0.0165 & 0.8950 & 0.5694 & 0.1050 & 12.00 \\
+YOLO11-pose & 0.0646$\pm$0.0181 & 0.0549 & 0.2027 & 0.6789$\pm$0.0213 & 0.8938 & 0.5641 & 0.1062 & 12.50 \\
+SimCC-R50 & 0.0600$\pm$0.0018 & 0.0421 & 0.1410 & 0.5287$\pm$0.0212 & 0.8639 & 0.4751 & 0.1361 & 13.00 \\
+RTMPose-S & 0.0869$\pm$0.0112 & 0.0201 & 0.0708 & 0.3907$\pm$0.0785 & 0.7253 & 0.3672 & 0.2747 & 14.75 \\
+Pixel-Linear & 0.1870$\pm$0.0088 & 0.0031 & 0.0159 & 0.1020$\pm$0.0135 & 0.3303 & 0.1226 & 0.6697 & 16.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Per-acupoint PCK@0.05 on Ear (13 acupoints) (mean over seeds; best bold, second underlined).}
+\label{tab:ear_grouped_perkp}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccccccccc}
+\toprule
+Model & e01 & e02 & e03 & e04 & e05 & e06 & e07 & e08 & e09 & e10 & e11 & e12 & e13 \\
+\midrule
+ViTPose-S & \textbf{0.849} & \textbf{0.937} & \textbf{0.889} & \underline{0.968} & \textbf{0.976} & 0.937 & \textbf{0.976} & \underline{0.833} & \textbf{0.992} & \underline{0.992} & \textbf{1.000} & \textbf{0.968} & \textbf{0.881} \\
+Swin-T & \underline{0.817} & \underline{0.921} & 0.865 & \textbf{0.976} & 0.960 & 0.937 & \underline{0.960} & 0.786 & \underline{0.984} & \underline{0.992} & \textbf{1.000} & \underline{0.937} & \underline{0.873} \\
+ConvNeXtV2-T & 0.746 & 0.857 & 0.873 & 0.960 & \textbf{0.976} & \underline{0.960} & 0.944 & \underline{0.833} & \underline{0.984} & \textbf{1.000} & \underline{0.992} & 0.873 & 0.762 \\
+SAN-R50 & 0.730 & 0.889 & 0.849 & \underline{0.968} & 0.960 & 0.881 & 0.937 & 0.770 & \underline{0.984} & \underline{0.992} & \underline{0.992} & 0.881 & 0.817 \\
+Hourglass & 0.746 & 0.865 & 0.865 & 0.929 & \textbf{0.976} & 0.889 & 0.952 & \textbf{0.865} & 0.960 & \textbf{1.000} & \underline{0.992} & 0.865 & 0.762 \\
+HRNet-W32 & 0.714 & 0.897 & \underline{0.881} & 0.929 & \textbf{0.976} & 0.873 & 0.937 & 0.786 & \textbf{0.992} & \underline{0.992} & 0.984 & 0.905 & 0.778 \\
+SimpleBaseline-R50 & 0.706 & 0.889 & \underline{0.881} & 0.937 & 0.944 & 0.881 & 0.905 & 0.794 & 0.968 & 0.976 & 0.984 & 0.873 & 0.770 \\
+Faster R-CNN & 0.683 & 0.810 & 0.849 & 0.960 & \underline{0.968} & \textbf{0.976} & 0.929 & 0.556 & \textbf{0.992} & \underline{0.992} & \underline{0.992} & 0.746 & 0.730 \\
+PIPNet-R18 & 0.579 & 0.810 & 0.786 & 0.786 & 0.841 & 0.738 & 0.794 & 0.563 & 0.929 & 0.929 & 0.905 & 0.722 & 0.635 \\
+CPM & 0.675 & 0.698 & 0.802 & 0.778 & 0.817 & 0.714 & 0.897 & 0.683 & 0.952 & 0.944 & 0.944 & 0.587 & 0.492 \\
+YOLOv5u & 0.667 & 0.738 & 0.794 & 0.730 & 0.833 & 0.690 & 0.698 & 0.341 & 0.937 & 0.968 & 0.913 & 0.778 & 0.706 \\
+YOLOv8-pose & 0.286 & 0.651 & 0.714 & 0.849 & 0.913 & 0.810 & 0.754 & 0.444 & 0.841 & 0.889 & 0.881 & 0.468 & 0.437 \\
+YOLO11-pose & 0.349 & 0.738 & 0.698 & 0.857 & 0.921 & 0.770 & 0.786 & 0.413 & 0.841 & 0.897 & 0.897 & 0.397 & 0.262 \\
+SimCC-R50 & 0.246 & 0.500 & 0.563 & 0.595 & 0.698 & 0.635 & 0.611 & 0.325 & 0.722 & 0.778 & 0.667 & 0.270 & 0.262 \\
+RTMPose-S & 0.222 & 0.421 & 0.405 & 0.460 & 0.548 & 0.357 & 0.429 & 0.317 & 0.492 & 0.603 & 0.516 & 0.151 & 0.159 \\
+Pixel-Linear & 0.000 & 0.056 & 0.071 & 0.190 & 0.238 & 0.190 & 0.071 & 0.095 & 0.159 & 0.143 & 0.079 & 0.008 & 0.024 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Detection-paradigm models: localisation rate (fraction of visible acupoints for which a detection is produced), PCK@0.05 and NME.}
+\label{tab:detect}
+\begin{tabular}{llccc}
+\toprule
+Dataset & Model & Det. rate & PCK@0.05 & NME \\
+\midrule
+ear & Faster R-CNN & \underline{0.938} & \textbf{0.8602} & 0.0798 \\
+ear & YOLO11-pose & \textbf{1.000} & 0.6789 & \textbf{0.0646} \\
+ear & YOLOv5u & 0.835 & \underline{0.7534} & 0.1686 \\
+ear & YOLOv8-pose & \textbf{1.000} & 0.6874 & \underline{0.0723} \\
+face & Faster R-CNN & \underline{0.998} & \textbf{0.8267} & \textbf{0.0618} \\
+face & YOLO11-pose & \textbf{1.000} & 0.3439 & 0.0910 \\
+face & YOLOv5u & 0.936 & \underline{0.7070} & 0.1291 \\
+face & YOLOv8-pose & \textbf{1.000} & 0.5132 & \underline{0.0808} \\
+hand & Faster R-CNN & 0.939 & 0.8638 & 0.0721 \\
+hand & YOLO11-pose & \underline{0.999} & \textbf{0.9170} & \textbf{0.0286} \\
+hand & YOLOv5u & 0.916 & \underline{0.8894} & 0.0850 \\
+hand & YOLOv8-pose & \textbf{1.000} & 0.8696 & \underline{0.0304} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Leakage control on the hand dataset: official random split vs the frame-group split (seed-mean). Grouping removes pairs with aHash distance $\leq 6$, but 85\% of test frames still have a train frame within 16/256; these numbers are frame-group, not cross-subject, performance.}
+\label{tab:leakage}
+\begin{tabular}{lcccc}
+\toprule
+Model & PCK@0.05 (official) & PCK@0.05 (grouped) & NME (official) & NME (grouped) \\
+\midrule
+Swin-T & \textbf{0.9896} & \textbf{0.9814} & \textbf{0.0141} & \underline{0.0181} \\
+ConvNeXtV2-T & 0.9653 & \underline{0.9802} & 0.0171 & \textbf{0.0174} \\
+ViTPose-S & \underline{0.9861} & 0.9705 & \underline{0.0143} & 0.0182 \\
+SimpleBaseline-R50 & 0.9699 & 0.9550 & 0.0173 & 0.0240 \\
+SAN-R50 & 0.9734 & 0.9492 & 0.0170 & 0.0252 \\
+Hourglass & 0.9815 & 0.9453 & 0.0158 & 0.0220 \\
+HRNet-W32 & 0.9803 & 0.9375 & \textbf{0.0141} & 0.0245 \\
+YOLO11-pose & 0.9537 & 0.9170 & 0.0223 & 0.0286 \\
+PIPNet-R18 & 0.9421 & 0.9115 & 0.0220 & 0.0265 \\
+YOLOv5u & 0.9630 & 0.8894 & 0.0460 & 0.0850 \\
+YOLOv8-pose & 0.9688 & 0.8696 & 0.0201 & 0.0304 \\
+Faster R-CNN & 0.9734 & 0.8638 & 0.0208 & 0.0721 \\
+SimCC-R50 & 0.9039 & 0.8180 & 0.0268 & 0.0365 \\
+RTMPose-S & 0.8808 & 0.7916 & 0.0287 & 0.0413 \\
+CPM & 0.9502 & 0.7346 & 0.0206 & 0.0646 \\
+Pixel-Linear & 0.0556 & 0.0287 & 0.2533 & 0.2215 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}

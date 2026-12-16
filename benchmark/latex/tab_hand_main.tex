@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Test-set performance on Hand (5 acupoints) — strict cross-session split (held-out visual cluster) (mean over seeds; best in \textbf{bold}, second \underline{underlined}).}
+\label{tab:hand_strict_main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & NME$\downarrow$ & PCK@0.01$\uparrow$ & PCK@0.02$\uparrow$ & PCK@0.05$\uparrow$ & PCK@0.10$\uparrow$ & AUC$\uparrow$ & Fail@0.1$\downarrow$ & Avg. rank \\
+\midrule
+YOLO11-pose & 0.1490$\pm$0.0348 & 0.0403 & \textbf{0.1437} & \textbf{0.4916}$\pm$0.0195 & \textbf{0.7472} & \textbf{0.4358} & \textbf{0.2528} & 1.75 \\
+Swin-T & \textbf{0.1096}$\pm$0.0107 & 0.0278 & 0.0934 & 0.3298$\pm$0.0516 & 0.5872 & 0.3038 & 0.4128 & 2.75 \\
+YOLOv8-pose & 0.1900$\pm$0.0234 & 0.0307 & \underline{0.1091} & \underline{0.4674}$\pm$0.0087 & \underline{0.7269} & \underline{0.4087} & \underline{0.2731} & 3.50 \\
+ViTPose-S & \underline{0.1310}$\pm$0.0176 & 0.0232 & 0.0831 & 0.3077$\pm$0.0604 & 0.5455 & 0.2847 & 0.4545 & 3.75 \\
+SimpleBaseline-R50 & 0.1494$\pm$0.0206 & 0.0118 & 0.0467 & 0.2396$\pm$0.0711 & 0.5137 & 0.2373 & 0.4863 & 5.75 \\
+ConvNeXtV2-T & 0.2355$\pm$0.1272 & 0.0225 & 0.0663 & 0.2346$\pm$0.1386 & 0.4089 & 0.2179 & 0.5911 & 7.00 \\
+SAN-R50 & 0.1690$\pm$0.0378 & 0.0093 & 0.0406 & 0.2053$\pm$0.0274 & 0.4635 & 0.2096 & 0.5365 & 7.50 \\
+PIPNet-R18 & 0.1412$\pm$0.0085 & 0.0082 & 0.0307 & 0.1597$\pm$0.0145 & 0.4143 & 0.1736 & 0.5857 & 8.00 \\
+YOLOv5u & 1.1121$\pm$0.0139 & \textbf{0.0439} & \underline{0.1091} & 0.1982$\pm$0.0081 & 0.2053 & 0.1617 & 0.7947 & 8.75 \\
+HRNet-W32 & 0.3809$\pm$0.0890 & 0.0132 & 0.0435 & 0.1487$\pm$0.0279 & 0.2656 & 0.1393 & 0.7344 & 10.50 \\
+SimCC-R50 & 0.1926$\pm$0.0203 & 0.0064 & 0.0250 & 0.1323$\pm$0.0125 & 0.3276 & 0.1399 & 0.6724 & 10.75 \\
+Faster R-CNN & 1.0143$\pm$0.1081 & \underline{0.0410} & 0.0766 & 0.1237$\pm$0.0306 & 0.1658 & 0.1124 & 0.8342 & 11.25 \\
+Hourglass & 0.4525$\pm$0.0975 & 0.0089 & 0.0332 & 0.1144$\pm$0.0328 & 0.2004 & 0.1062 & 0.7996 & 12.75 \\
+CPM & 0.3321$\pm$0.0291 & 0.0078 & 0.0267 & 0.1116$\pm$0.0050 & 0.2406 & 0.1113 & 0.7594 & 12.75 \\
+RTMPose-S & 0.2878$\pm$0.0421 & 0.0025 & 0.0121 & 0.0791$\pm$0.0159 & 0.2157 & 0.0869 & 0.7843 & 13.75 \\
+Pixel-Linear & 0.6290$\pm$0.0291 & 0.0000 & 0.0004 & 0.0046$\pm$0.0035 & 0.0299 & 0.0083 & 0.9701 & 15.50 \\
+\bottomrule
+\end{tabular}}
+\end{table}

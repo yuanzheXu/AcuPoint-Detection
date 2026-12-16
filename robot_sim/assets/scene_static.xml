@@ -1,0 +1,45 @@
+<mujoco model="dummy_static">
+  <compiler angle="radian" meshdir="." autolimits="true"/>
+  <asset>
+    <mesh name="base" file="dummy/meshes/base.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="base_plate" file="dummy/meshes/base_plate.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j1" file="dummy/meshes/j1.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j2j3" file="dummy/meshes/j2j3.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j4" file="dummy/meshes/j4.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j4_flange" file="dummy/meshes/j4_flange.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j5_flange" file="dummy/meshes/j5_flange.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j5a" file="dummy/meshes/j5a.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j5b" file="dummy/meshes/j5b.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="j6" file="dummy/meshes/j6.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="shell_a" file="dummy/meshes/shell_a.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="shell_b" file="dummy/meshes/shell_b.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="shell_c" file="dummy/meshes/shell_c.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="head" file="head/head.obj"/>
+  </asset>
+  <worldbody>
+    <light pos="1 0 1.5" dir="-1 0 -1"/>
+    <light pos="-1 0 1" dir="1 0 -1"/>
+    <geom name="floor" type="plane" size="2 2 0.05" rgba="0.25 0.27 0.3 1"/>
+    <body name="arm" pos="0 0.075 0.085">
+      <geom type="mesh" mesh="base" rgba="0.15 0.15 0.17 1"/>
+      <geom type="mesh" mesh="base_plate" rgba="0.15 0.15 0.17 1"/>
+      <geom type="mesh" mesh="j1" rgba="0.88 0.89 0.92 1"/>
+      <geom type="mesh" mesh="j2j3" rgba="0.88 0.89 0.92 1"/>
+      <geom type="mesh" mesh="j4" rgba="0.88 0.89 0.92 1"/>
+      <geom type="mesh" mesh="j4_flange" rgba="0.25 0.25 0.28 1"/>
+      <geom type="mesh" mesh="j5a" rgba="0.88 0.89 0.92 1"/>
+      <geom type="mesh" mesh="j5b" rgba="0.88 0.89 0.92 1"/>
+      <geom type="mesh" mesh="j5_flange" rgba="0.25 0.25 0.28 1"/>
+      <geom type="mesh" mesh="j6" rgba="0.88 0.89 0.92 1"/>
+      <geom type="mesh" mesh="shell_a" rgba="0.35 0.55 0.85 1"/>
+      <geom type="mesh" mesh="shell_b" rgba="0.35 0.55 0.85 1"/>
+      <geom type="mesh" mesh="shell_c" rgba="0.35 0.55 0.85 1"/>
+    </body>
+    <body name="head" pos="0.36 0 0.3">
+      <geom type="mesh" mesh="head" rgba="0.86 0.72 0.62 1"/>
+    </body>
+    <body name="stand" pos="0.36 0 0">
+      <geom type="cylinder" size="0.03 0.150" pos="0 0 0.150" rgba="0.4 0.4 0.45 1"/>
+    </body>
+  </worldbody>
+</mujoco>

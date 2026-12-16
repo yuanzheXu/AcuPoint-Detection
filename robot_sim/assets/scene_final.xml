@@ -1,0 +1,73 @@
+<mujoco model="MuJoCo Model">
+  <compiler angle="radian" meshdir="Y:\acupoint_rl\assets"/>
+
+  <asset>
+    <mesh name="dummy_base_board" content_type="model/stl" file="unity_arm_z/dummy_base_board.stl"/>
+    <mesh name="l1_dummy_j1" content_type="model/stl" file="unity_arm_link2/l1_dummy_j1.stl"/>
+    <mesh name="l2_dummy_j2_j3" content_type="model/stl" file="unity_arm_link2/l2_dummy_j2_j3.stl"/>
+    <mesh name="l4_dummy_j4" content_type="model/stl" file="unity_arm_link2/l4_dummy_j4.stl"/>
+    <mesh name="l5_dummy_j5" content_type="model/stl" file="unity_arm_link2/l5_dummy_j5.stl"/>
+    <mesh name="l5_dummy_j6" content_type="model/stl" file="unity_arm_link2/l5_dummy_j6.stl"/>
+    <mesh name="head" content_type="model/obj" file="head/head.obj"/>
+    <mesh name="hand" content_type="model/obj" file="hand/hand.obj"/>
+    <mesh name="d435" content_type="model/stl" file="camera/d435.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+
+  <worldbody>
+    <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.18 0.18 0.2 1" mesh="dummy_base_board"/>
+    <body name="j1" pos="0 0 0.109">
+      <joint name="joint_j1" range="-3.14159 3.29867"/>
+      <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+      <body name="l1">
+        <geom quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l1_dummy_j1"/>
+        <body name="j2" pos="0.035 0 0">
+          <joint name="joint_j2" range="-2.96706 2.96706" axis="1 0 0"/>
+          <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+          <body name="l2">
+            <geom pos="1.38778e-16 -1.59595e-16 -3.19189e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l2_dummy_j2_j3"/>
+            <body name="j3" pos="0 0 0.146">
+              <joint name="joint_j3" range="-1.309 1.67552" axis="1 0 0"/>
+              <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+              <body name="l3" quat="0.707107 0 0.707107 0">
+                <body name="j4" pos="-0.052 0 0">
+                  <joint name="joint_j4" range="0 3.14159" axis="0 -1 0"/>
+                  <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+                  <body name="l4">
+                    <geom pos="-5.81132e-17 -9.71445e-17 2.35922e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l4_dummy_j4"/>
+                    <body name="j5" pos="0 0 0.115">
+                      <joint name="joint_j5" range="-3.14159 3.14159"/>
+                      <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+                      <body name="l5">
+                        <geom pos="8.13152e-19 -3.19189e-16 4.996e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l5_dummy_j5"/>
+                        <geom pos="3.04932e-20 -3.33067e-16 2.498e-16" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.86 0.88 0.92 1" mesh="l5_dummy_j6"/>
+                        <geom pos="0 0.245 -0.14" quat="0.707107 0.707107 0 0" type="mesh" contype="0" conaffinity="0" rgba="0.45 0.47 0.5 1" mesh="d435"/>
+                        <site name="cam_site" pos="0 0.245 -0.14" quat="0.707107 0.707107 0 0"/>
+                        <body name="j6" pos="0 0 0.072">
+                          <joint name="joint_j6" range="-1.74533 2.0944"/>
+                          <geom size="0.002" contype="0" conaffinity="0" rgba="0.2 0.2 0.2 1"/>
+                          <body name="l6"/>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="head" pos="0.28 0 0.1">
+      <geom type="mesh" rgba="0.86 0.72 0.62 1" mesh="head"/>
+    </body>
+    <body pos="0.28 0 0.05">
+      <geom size="0.03 0.05" type="cylinder" rgba="0.4 0.4 0.45 1"/>
+    </body>
+    <body name="hand_d" pos="-0.08 0.22 0.045" quat="0 0 1 0">
+      <geom pos="-7.45931e-17 4.71845e-16 3.20924e-17" quat="1 0 0 0" type="mesh" rgba="0.88 0.75 0.66 1" mesh="hand"/>
+    </body>
+    <body name="hand_p" pos="0.1 0.22 0.045">
+      <geom pos="-7.45931e-17 4.71845e-16 3.20924e-17" quat="1 0 0 0" type="mesh" rgba="0.88 0.75 0.66 1" mesh="hand"/>
+    </body>
+  </worldbody>
+</mujoco>

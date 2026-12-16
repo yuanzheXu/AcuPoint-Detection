@@ -1,0 +1,7 @@
+<mujoco><compiler angle="radian"/>
+<visual><global offwidth="640" offheight="640"/></visual>
+<asset><mesh name="hand" file="hand/hand.obj"/></asset>
+<worldbody><light pos="1 0 1" dir="-1 0 -1"/><light pos="0 0 2" dir="0 0 -1"/>
+<geom type="plane" size="2 2 0.1" rgba="0.3 0.3 0.3 1"/>
+<geom type="sphere" size="0.05" pos="0.3 0 0.05" rgba="1 0 0 1"/>
+<geom type="mesh" mesh="hand" rgba="0.86 0.72 0.62 1"/></worldbody></mujoco>

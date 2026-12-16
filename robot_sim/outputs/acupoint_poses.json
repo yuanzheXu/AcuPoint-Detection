@@ -1,0 +1,683 @@
+{
+ "arm_model": "assets/cad_arm.xml",
+ "head_pose_mm": [
+  0.0,
+  400.0,
+  180.0
+ ],
+ "face_anchor_mm": [
+  0.0,
+  100.0,
+  290.0
+ ],
+ "face_standoffs_mm": [
+  180.0,
+  200.0,
+  220.0
+ ],
+ "hand_anchor_mm": [
+  83.8,
+  198.6,
+  216.5
+ ],
+ "hand_standoffs_mm": [
+  120.0,
+  140.0,
+  160.0
+ ],
+ "joint_limits_deg": [
+  [
+   -179.91,
+   -170.17,
+   -75.06,
+   0.0,
+   -179.91,
+   -100.27
+  ],
+  [
+   189.08,
+   170.17,
+   96.26,
+   179.91,
+   179.91,
+   119.75
+  ]
+ ],
+ "units": {
+  "xyz": "mm, world frame, z-up, arm base at origin",
+  "camera": "mm, end-effector camera position",
+  "q": "deg, joint_j1..joint_j6",
+  "ik_pos_err": "mm (camera position residual)",
+  "ik_rot_err": "deg (camera orientation residual)"
+ },
+ "note": "standoff chosen per point from the sweep to minimise IK residual; camera aims along dir toward the acupoint",
+ "rows": [
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F01",
+   "conf": 0.8475,
+   "visible": true,
+   "xyz_mm": [
+    -3.496,
+    344.499,
+    333.862
+   ],
+   "approach_dir": [
+    -0.01407,
+    0.98419,
+    0.17656
+   ],
+   "standoff_mm": 220.0,
+   "cam_xyz_mm": [
+    -0.4,
+    127.977,
+    295.019
+   ],
+   "q_deg": [
+    -3.309,
+    56.6832,
+    -47.4588,
+    76.582,
+    4.1774,
+    -77.2776
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F02",
+   "conf": 0.8257,
+   "visible": true,
+   "xyz_mm": [
+    -12.441,
+    347.286,
+    331.511
+   ],
+   "approach_dir": [
+    -0.04956,
+    0.98499,
+    0.16535
+   ],
+   "standoff_mm": 220.0,
+   "cam_xyz_mm": [
+    -1.539,
+    130.588,
+    295.135
+   ],
+   "q_deg": [
+    46.6977,
+    58.081,
+    -46.5362,
+    91.6428,
+    -43.0875,
+    -83.2336
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F03",
+   "conf": 0.8653,
+   "visible": true,
+   "xyz_mm": [
+    4.111,
+    346.502,
+    331.035
+   ],
+   "approach_dir": [
+    0.01645,
+    0.98629,
+    0.16419
+   ],
+   "standoff_mm": 220.0,
+   "cam_xyz_mm": [
+    0.492,
+    129.518,
+    294.914
+   ],
+   "q_deg": [
+    -0.1434,
+    56.1214,
+    -46.8124,
+    100.4042,
+    -0.7272,
+    -100.2676
+   ],
+   "ik_pos_err_mm": 0.485,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F04",
+   "conf": 0.9348,
+   "visible": false,
+   "xyz_mm": [
+    -8.754,
+    352.675,
+    326.478
+   ],
+   "approach_dir": [
+    -0.03427,
+    0.98916,
+    0.1428
+   ],
+   "standoff_mm": 220.0,
+   "cam_xyz_mm": [
+    -1.215,
+    135.06,
+    295.062
+   ],
+   "q_deg": [
+    2.9377,
+    53.8673,
+    -45.1099,
+    59.9356,
+    -1.0904,
+    -59.795
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F05",
+   "conf": 0.99,
+   "visible": true,
+   "xyz_mm": [
+    1.597,
+    349.895,
+    327.612
+   ],
+   "approach_dir": [
+    0.00632,
+    0.98884,
+    0.14883
+   ],
+   "standoff_mm": 220.0,
+   "cam_xyz_mm": [
+    0.207,
+    132.35,
+    294.869
+   ],
+   "q_deg": [
+    -2.5243,
+    54.836,
+    -45.9937,
+    97.3925,
+    2.152,
+    -97.719
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F06",
+   "conf": 0.7523,
+   "visible": true,
+   "xyz_mm": [
+    -13.626,
+    348.385,
+    309.208
+   ],
+   "approach_dir": [
+    -0.05461,
+    0.99554,
+    0.07699
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    -2.703,
+    149.278,
+    293.811
+   ],
+   "q_deg": [
+    -14.2864,
+    47.4119,
+    -41.9572,
+    92.6442,
+    17.3922,
+    -94.155
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F07",
+   "conf": 0.72,
+   "visible": true,
+   "xyz_mm": [
+    3.969,
+    342.404,
+    304.822
+   ],
+   "approach_dir": [
+    0.01634,
+    0.998,
+    0.06102
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    0.701,
+    142.804,
+    292.617
+   ],
+   "q_deg": [
+    21.3353,
+    50.8227,
+    -41.5004,
+    76.7039,
+    -22.8761,
+    -74.1824
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F08",
+   "conf": 0.8656,
+   "visible": true,
+   "xyz_mm": [
+    -13.626,
+    348.385,
+    309.208
+   ],
+   "approach_dir": [
+    -0.05461,
+    0.99554,
+    0.07699
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    -2.703,
+    149.278,
+    293.811
+   ],
+   "q_deg": [
+    -14.2864,
+    47.4119,
+    -41.9572,
+    92.6442,
+    17.3922,
+    -94.155
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F09",
+   "conf": 0.8913,
+   "visible": false,
+   "xyz_mm": [
+    -12.363,
+    348.262,
+    310.48
+   ],
+   "approach_dir": [
+    -0.04957,
+    0.99539,
+    0.08211
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    -2.449,
+    149.184,
+    294.057
+   ],
+   "q_deg": [
+    -12.8942,
+    47.5916,
+    -42.1717,
+    91.8754,
+    15.6991,
+    -93.2742
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F11",
+   "conf": 0.7904,
+   "visible": true,
+   "xyz_mm": [
+    14.503,
+    358.383,
+    272.161
+   ],
+   "approach_dir": [
+    0.05591,
+    0.99606,
+    -0.06877
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    3.321,
+    159.17,
+    285.915
+   ],
+   "q_deg": [
+    15.8717,
+    43.2844,
+    -35.7292,
+    59.5005,
+    -22.2449,
+    -58.8904
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face",
+   "source": "backproject.json",
+   "code": "F12",
+   "conf": 0.9044,
+   "visible": true,
+   "xyz_mm": [
+    -3.399,
+    342.278,
+    276.541
+   ],
+   "approach_dir": [
+    -0.01401,
+    0.99836,
+    -0.05546
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    -0.598,
+    142.606,
+    287.633
+   ],
+   "q_deg": [
+    21.234,
+    48.8486,
+    -35.7241,
+    52.6002,
+    -26.0226,
+    -50.7922
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face_named",
+   "source": "scene_blender.json",
+   "code": "Yintang",
+   "conf": null,
+   "visible": true,
+   "xyz_mm": [
+    0.0,
+    341.0,
+    309.0
+   ],
+   "approach_dir": [
+    0.0,
+    0.99691,
+    0.07859
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    0.0,
+    141.619,
+    293.281
+   ],
+   "q_deg": [
+    15.0507,
+    51.308,
+    -42.2605,
+    74.0933,
+    -15.6153,
+    -72.3055
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face_named",
+   "source": "scene_blender.json",
+   "code": "TaiyangL",
+   "conf": null,
+   "visible": true,
+   "xyz_mm": [
+    26.0,
+    361.0,
+    302.0
+   ],
+   "approach_dir": [
+    0.09902,
+    0.99404,
+    0.0457
+   ],
+   "standoff_mm": 200.0,
+   "cam_xyz_mm": [
+    6.195,
+    162.193,
+    292.859
+   ],
+   "q_deg": [
+    13.2614,
+    43.4922,
+    -40.0001,
+    87.8937,
+    -18.9429,
+    -86.8742
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "face_named",
+   "source": "scene_blender.json",
+   "code": "EarL",
+   "conf": null,
+   "visible": true,
+   "xyz_mm": [
+    48.0,
+    404.0,
+    319.0
+   ],
+   "approach_dir": [
+    0.15527,
+    0.98341,
+    0.09381
+   ],
+   "standoff_mm": 220.0,
+   "cam_xyz_mm": [
+    13.84,
+    187.65,
+    298.361
+   ],
+   "q_deg": [
+    8.6383,
+    34.0376,
+    -33.825,
+    101.1324,
+    -18.4083,
+    -100.2676
+   ],
+   "ik_pos_err_mm": 5.592,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "hand",
+   "source": "detect_hand.json",
+   "code": "TE3",
+   "conf": 0.8602,
+   "visible": true,
+   "xyz_mm": [
+    98.849,
+    236.708,
+    60.673
+   ],
+   "approach_dir": [
+    0.0934,
+    0.23651,
+    -0.96713
+   ],
+   "standoff_mm": 120.0,
+   "cam_xyz_mm": [
+    87.641,
+    208.326,
+    176.729
+   ],
+   "q_deg": [
+    -22.0096,
+    -18.7434,
+    20.2422,
+    0.0,
+    -76.7678,
+    0.4457
+   ],
+   "ik_pos_err_mm": 0.095,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "hand",
+   "source": "detect_hand.json",
+   "code": "LI4",
+   "conf": 0.7511,
+   "visible": true,
+   "xyz_mm": [
+    92.664,
+    222.225,
+    60.944
+   ],
+   "approach_dir": [
+    0.05624,
+    0.14991,
+    -0.9871
+   ],
+   "standoff_mm": 120.0,
+   "cam_xyz_mm": [
+    85.914,
+    204.235,
+    179.396
+   ],
+   "q_deg": [
+    -21.9855,
+    -51.9699,
+    92.8954,
+    0.0,
+    -121.7146,
+    1.4018
+   ],
+   "ik_pos_err_mm": 0.118,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "hand",
+   "source": "detect_hand.json",
+   "code": "LI5",
+   "conf": 0.7987,
+   "visible": true,
+   "xyz_mm": [
+    94.818,
+    235.396,
+    60.648
+   ],
+   "approach_dir": [
+    0.06864,
+    0.22924,
+    -0.97095
+   ],
+   "standoff_mm": 120.0,
+   "cam_xyz_mm": [
+    86.581,
+    207.888,
+    177.161
+   ],
+   "q_deg": [
+    -21.5871,
+    -19.5189,
+    21.8976,
+    0.0,
+    -78.5828,
+    4.775
+   ],
+   "ik_pos_err_mm": 0.893,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "hand",
+   "source": "detect_hand.json",
+   "code": "LU10",
+   "conf": 0.008,
+   "visible": true,
+   "xyz_mm": [
+    95.894,
+    278.939,
+    58.462
+   ],
+   "approach_dir": [
+    0.06806,
+    0.45211,
+    -0.88936
+   ],
+   "standoff_mm": 120.0,
+   "cam_xyz_mm": [
+    87.727,
+    224.686,
+    165.186
+   ],
+   "q_deg": [
+    -19.0067,
+    -11.2405,
+    -0.3389,
+    0.0,
+    -51.601,
+    9.3114
+   ],
+   "ik_pos_err_mm": 6.356,
+   "ik_rot_err_deg": 0.0
+  },
+  {
+   "group": "hand",
+   "source": "detect_hand.json",
+   "code": "HT7",
+   "conf": 0.0134,
+   "visible": true,
+   "xyz_mm": [
+    100.832,
+    205.337,
+    61.362
+   ],
+   "approach_dir": [
+    0.10903,
+    0.04313,
+    -0.9931
+   ],
+   "standoff_mm": 120.0,
+   "cam_xyz_mm": [
+    87.749,
+    200.162,
+    180.534
+   ],
+   "q_deg": [
+    -19.9233,
+    -29.8146,
+    42.1705,
+    5.0853,
+    -97.8515,
+    20.952
+   ],
+   "ik_pos_err_mm": 0.0,
+   "ik_rot_err_deg": 0.0
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Per-acupoint PCK@0.05 on Ear (13 acupoints) (mean over seeds; best bold, second underlined).}
+\label{tab:ear_grouped_perkp}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccccccccc}
+\toprule
+Model & e01 & e02 & e03 & e04 & e05 & e06 & e07 & e08 & e09 & e10 & e11 & e12 & e13 \\
+\midrule
+ViTPose-S & \textbf{0.849} & \textbf{0.937} & \textbf{0.889} & \underline{0.968} & \textbf{0.976} & 0.937 & \textbf{0.976} & \underline{0.833} & \textbf{0.992} & \underline{0.992} & \textbf{1.000} & \textbf{0.968} & \textbf{0.881} \\
+Swin-T & \underline{0.817} & \underline{0.921} & 0.865 & \textbf{0.976} & 0.960 & 0.937 & \underline{0.960} & 0.786 & \underline{0.984} & \underline{0.992} & \textbf{1.000} & \underline{0.937} & \underline{0.873} \\
+ConvNeXtV2-T & 0.746 & 0.857 & 0.873 & 0.960 & \textbf{0.976} & \underline{0.960} & 0.944 & \underline{0.833} & \underline{0.984} & \textbf{1.000} & \underline{0.992} & 0.873 & 0.762 \\
+SAN-R50 & 0.730 & 0.889 & 0.849 & \underline{0.968} & 0.960 & 0.881 & 0.937 & 0.770 & \underline{0.984} & \underline{0.992} & \underline{0.992} & 0.881 & 0.817 \\
+Hourglass & 0.746 & 0.865 & 0.865 & 0.929 & \textbf{0.976} & 0.889 & 0.952 & \textbf{0.865} & 0.960 & \textbf{1.000} & \underline{0.992} & 0.865 & 0.762 \\
+HRNet-W32 & 0.714 & 0.897 & \underline{0.881} & 0.929 & \textbf{0.976} & 0.873 & 0.937 & 0.786 & \textbf{0.992} & \underline{0.992} & 0.984 & 0.905 & 0.778 \\
+SimpleBaseline-R50 & 0.706 & 0.889 & \underline{0.881} & 0.937 & 0.944 & 0.881 & 0.905 & 0.794 & 0.968 & 0.976 & 0.984 & 0.873 & 0.770 \\
+Faster R-CNN & 0.683 & 0.810 & 0.849 & 0.960 & \underline{0.968} & \textbf{0.976} & 0.929 & 0.556 & \textbf{0.992} & \underline{0.992} & \underline{0.992} & 0.746 & 0.730 \\
+PIPNet-R18 & 0.579 & 0.810 & 0.786 & 0.786 & 0.841 & 0.738 & 0.794 & 0.563 & 0.929 & 0.929 & 0.905 & 0.722 & 0.635 \\
+CPM & 0.675 & 0.698 & 0.802 & 0.778 & 0.817 & 0.714 & 0.897 & 0.683 & 0.952 & 0.944 & 0.944 & 0.587 & 0.492 \\
+YOLOv5u & 0.667 & 0.738 & 0.794 & 0.730 & 0.833 & 0.690 & 0.698 & 0.341 & 0.937 & 0.968 & 0.913 & 0.778 & 0.706 \\
+YOLOv8-pose & 0.286 & 0.651 & 0.714 & 0.849 & 0.913 & 0.810 & 0.754 & 0.444 & 0.841 & 0.889 & 0.881 & 0.468 & 0.437 \\
+YOLO11-pose & 0.349 & 0.738 & 0.698 & 0.857 & 0.921 & 0.770 & 0.786 & 0.413 & 0.841 & 0.897 & 0.897 & 0.397 & 0.262 \\
+SimCC-R50 & 0.246 & 0.500 & 0.563 & 0.595 & 0.698 & 0.635 & 0.611 & 0.325 & 0.722 & 0.778 & 0.667 & 0.270 & 0.262 \\
+RTMPose-S & 0.222 & 0.421 & 0.405 & 0.460 & 0.548 & 0.357 & 0.429 & 0.317 & 0.492 & 0.603 & 0.516 & 0.151 & 0.159 \\
+Pixel-Linear & 0.000 & 0.056 & 0.071 & 0.190 & 0.238 & 0.190 & 0.071 & 0.095 & 0.159 & 0.143 & 0.079 & 0.008 & 0.024 \\
+\bottomrule
+\end{tabular}}
+\end{table}

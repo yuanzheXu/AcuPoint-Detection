@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{PCK@0.05 by hand side (dorsum vs palm), seed-mean; best bold, second underlined.}
+\label{tab:hand_side}
+\begin{tabular}{lcc}
+\toprule
+Model & Dorsum & Palm \\
+\midrule
+Swin-T & \underline{0.9768} & \textbf{0.9888} \\
+ConvNeXtV2-T & \textbf{0.9812} & \underline{0.9787} \\
+ViTPose-S & 0.9686 & 0.9736 \\
+SimpleBaseline-R50 & 0.9730 & 0.9258 \\
+Hourglass & 0.9429 & 0.9492 \\
+SAN-R50 & 0.9667 & 0.9207 \\
+HRNet-W32 & 0.9667 & 0.8902 \\
+YOLO11-pose & 0.9021 & 0.9411 \\
+PIPNet-R18 & 0.9222 & 0.8943 \\
+YOLOv5u & 0.8550 & 0.9451 \\
+YOLOv8-pose & 0.8562 & 0.8913 \\
+Faster R-CNN & 0.8851 & 0.8293 \\
+SimCC-R50 & 0.8443 & 0.7754 \\
+RTMPose-S & 0.8431 & 0.7083 \\
+CPM & 0.7301 & 0.7419 \\
+Pixel-Linear & 0.0402 & 0.0102 \\
+\bottomrule
+\end{tabular}
+\end{table}

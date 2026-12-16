@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Model size and single-image latency on one V100 (batch 32 for keypoint models; detector/pose latency is per image). Best bold, second underlined.}
+\label{tab:efficiency}
+\begin{tabular}{lcc}
+\toprule
+Model & Params (M)$\downarrow$ & Latency (ms)$\downarrow$ \\
+\midrule
+ConvNeXtV2-T & 33.11 & 1.769 \\
+ViTPose-S & 24.65 & 1.222 \\
+Swin-T & 32.76 & 1.645 \\
+Hourglass & 1.34 & 0.304 \\
+SimpleBaseline-R50 & 34.00 & 1.238 \\
+HRNet-W32 & 9.01 & 0.868 \\
+SAN-R50 & 34.00 & 1.232 \\
+YOLOv5u & 2.64 & 9.402 \\
+PIPNet-R18 & 15.37 & 0.543 \\
+Faster R-CNN & 43.28 & 65.956 \\
+YOLO11-pose & 2.66 & 11.613 \\
+YOLOv8-pose & 3.08 & 9.530 \\
+SimCC-R50 & 34.52 & 0.906 \\
+CPM & \underline{0.86} & 0.316 \\
+RTMPose-S & 4.40 & \underline{0.146} \\
+Pixel-Linear & \textbf{0.01} & \textbf{0.004} \\
+\bottomrule
+\end{tabular}
+\end{table}

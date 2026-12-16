@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Test-set performance on Face (12 acupoints) (mean over seeds; best in \textbf{bold}, second \underline{underlined}).}
+\label{tab:face_grouped_main}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+Model & NME$\downarrow$ & PCK@0.01$\uparrow$ & PCK@0.02$\uparrow$ & PCK@0.05$\uparrow$ & PCK@0.10$\uparrow$ & AUC$\uparrow$ & Fail@0.1$\downarrow$ & Avg. rank \\
+\midrule
+Hourglass & \textbf{0.0517}$\pm$0.0063 & 0.1620 & 0.4689 & \underline{0.8003}$\pm$0.0374 & \underline{0.8393} & \underline{0.6618} & \underline{0.1607} & 2.00 \\
+Faster R-CNN & 0.0618$\pm$0.0048 & \textbf{0.3056} & \textbf{0.6634} & \textbf{0.8267}$\pm$0.0067 & 0.8386 & \textbf{0.7168} & 0.1614 & 2.25 \\
+Swin-T & \underline{0.0518}$\pm$0.0028 & 0.1448 & 0.3981 & 0.7950$\pm$0.0294 & \textbf{0.8505} & 0.6429 & \textbf{0.1495} & 3.25 \\
+HRNet-W32 & 0.0589$\pm$0.0026 & 0.1429 & 0.4015 & 0.7698$\pm$0.0043 & 0.8089 & 0.6230 & 0.1911 & 4.50 \\
+ViTPose-S & 0.0551$\pm$0.0030 & 0.1310 & 0.3763 & 0.7804$\pm$0.0288 & 0.8380 & 0.6322 & 0.1620 & 4.75 \\
+SimpleBaseline-R50 & 0.0662$\pm$0.0053 & 0.1607 & 0.3783 & 0.7341$\pm$0.0180 & 0.7817 & 0.5975 & 0.2183 & 7.25 \\
+SimCC-R50 & 0.0605$\pm$0.0033 & 0.1409 & 0.3770 & 0.6991$\pm$0.0159 & 0.8095 & 0.5841 & 0.1905 & 7.50 \\
+SAN-R50 & 0.0639$\pm$0.0034 & 0.1124 & 0.3274 & 0.7533$\pm$0.0108 & 0.8075 & 0.5981 & 0.1925 & 7.50 \\
+YOLOv5u & 0.1291$\pm$0.0158 & \underline{0.2758} & \underline{0.5694} & 0.7070$\pm$0.0468 & 0.7414 & 0.6197 & 0.2586 & 8.00 \\
+RTMPose-S & 0.0715$\pm$0.0086 & 0.0635 & 0.1984 & 0.5767$\pm$0.0374 & 0.7824 & 0.4919 & 0.2176 & 10.50 \\
+CPM & 0.0993$\pm$0.0072 & 0.1442 & 0.3631 & 0.6521$\pm$0.0279 & 0.6944 & 0.5379 & 0.3056 & 11.00 \\
+YOLOv8-pose & 0.0808$\pm$0.0090 & 0.0595 & 0.1878 & 0.5132$\pm$0.0991 & 0.7751 & 0.4554 & 0.2249 & 12.00 \\
+PIPNet-R18 & 0.0775$\pm$0.0061 & 0.0423 & 0.1310 & 0.4246$\pm$0.0234 & 0.7249 & 0.3932 & 0.2751 & 12.75 \\
+ConvNeXtV2-T & 0.0781$\pm$0.0104 & 0.0245 & 0.1058 & 0.4451$\pm$0.0440 & 0.7798 & 0.4173 & 0.2202 & 13.00 \\
+YOLO11-pose & 0.0910$\pm$0.0011 & 0.0384 & 0.1177 & 0.3439$\pm$0.0423 & 0.7586 & 0.3676 & 0.2414 & 14.50 \\
+Pixel-Linear & 0.0841$\pm$0.0018 & 0.0198 & 0.0714 & 0.3234$\pm$0.0191 & 0.6693 & 0.3159 & 0.3307 & 15.25 \\
+\bottomrule
+\end{tabular}}
+\end{table}

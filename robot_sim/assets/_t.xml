@@ -1,0 +1,1 @@
+<mujoco><visual><global offwidth="400" offheight="400"/></visual><worldbody><light pos="0 0 1"/><geom type="sphere" size="0.1" rgba="1 0 0 1"/></worldbody></mujoco>

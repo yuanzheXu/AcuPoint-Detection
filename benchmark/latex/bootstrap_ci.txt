@@ -1,0 +1,4 @@
+Best hand model (Swin-T) test-set bootstrap 95% CI (2000 image resamples, seed 1): NME = 0.0182 [0.0169, 0.0197], PCK@0.05 = 0.9849 [0.9757, 0.9929], N_test_images = 341.
+Best hand [strict cross-session] model (YOLO11-pose) test-set bootstrap 95% CI (2000 image resamples, seed 1): NME = 0.1956 [0.1566, 0.2393], PCK@0.05 = 0.5041 [0.4633, 0.5459], N_test_images = 383.
+Best face model (Faster R-CNN) test-set bootstrap 95% CI (2000 image resamples, seed 1): NME = 0.0589 [0.0376, 0.0846], PCK@0.05 = 0.8337 [0.7619, 0.8988], N_test_images = 42.
+Best ear model (ViTPose-S) test-set bootstrap 95% CI (2000 image resamples, seed 1): NME = 0.0250 [0.0231, 0.0271], PCK@0.05 = 0.9347 [0.9066, 0.9579], N_test_images = 42.

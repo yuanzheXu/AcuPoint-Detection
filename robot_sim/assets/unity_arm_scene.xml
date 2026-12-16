@@ -1,0 +1,18 @@
+<mujoco><compiler angle="radian" meshdir="unity_arm_z"/>
+<asset>
+    <mesh name="dummy_base_board" file="dummy_base_board.stl"/>
+    <mesh name="dummy_j1" file="dummy_j1.stl"/>
+    <mesh name="dummy_j2_j3" file="dummy_j2_j3.stl"/>
+    <mesh name="dummy_j4" file="dummy_j4.stl"/>
+    <mesh name="dummy_j5" file="dummy_j5.stl"/>
+    <mesh name="dummy_j6" file="dummy_j6.stl"/>
+</asset>
+<worldbody><light pos="1 0 1.5" dir="-1 0 -1"/><light pos="-1 0 1" dir="1 0 -1"/>
+<geom type="plane" size="2 2 0.05" rgba="0.30 0.32 0.35 1"/>
+      <geom type="mesh" mesh="dummy_base_board" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="dummy_j1" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="dummy_j2_j3" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="dummy_j4" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="dummy_j5" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="dummy_j6" rgba="0.85 0.87 0.92 1"/>
+</worldbody></mujoco>

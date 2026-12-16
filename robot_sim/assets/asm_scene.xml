@@ -1,0 +1,33 @@
+<mujoco><compiler angle="radian" meshdir="dummy"/>
+<asset>
+    <mesh name="base" file="asm/base.stl"/>
+    <mesh name="base_plate" file="asm/base_plate.stl"/>
+    <mesh name="j1" file="asm/j1.stl"/>
+    <mesh name="j2j3" file="asm/j2j3.stl"/>
+    <mesh name="j4" file="asm/j4.stl"/>
+    <mesh name="j4_flange" file="asm/j4_flange.stl"/>
+    <mesh name="j5a" file="asm/j5a.stl"/>
+    <mesh name="j5b" file="asm/j5b.stl"/>
+    <mesh name="j5_flange" file="asm/j5_flange.stl"/>
+    <mesh name="j6" file="asm/j6.stl"/>
+    <mesh name="shell_a" file="asm/shell_a.stl"/>
+    <mesh name="shell_b" file="asm/shell_b.stl"/>
+    <mesh name="shell_c" file="asm/shell_c.stl"/>
+</asset>
+<worldbody><light pos="1 0 1.5" dir="-1 0 -1"/><light pos="-1 0 1" dir="1 0 -1"/>
+<geom type="plane" size="2 2 0.05" rgba="0.30 0.32 0.35 1"/>
+<body name="asm">
+      <geom type="mesh" mesh="base" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="base_plate" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j1" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j2j3" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j4" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j4_flange" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j5a" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j5b" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j5_flange" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="j6" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="shell_a" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="shell_b" rgba="0.85 0.87 0.92 1"/>
+      <geom type="mesh" mesh="shell_c" rgba="0.85 0.87 0.92 1"/>
+</body></worldbody></mujoco>
