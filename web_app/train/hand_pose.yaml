@@ -1,0 +1,12 @@
+path: D:/acupoint/datasets/yolo/hand/pose
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: TE3
+  1: LI4
+  2: LI5
+  3: LU10
+  4: HT7
+kpt_shape: [5, 3]
+flip_idx: [0, 1, 2, 3, 4]

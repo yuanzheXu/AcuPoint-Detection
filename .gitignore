@@ -2,3 +2,11 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+web_app/venv/
+web_app/models/*.pt
+web_app/certs/
+web_app/server/users.json
+web_app/server/session_secret
+web_app/tools/cloudflared.exe
+web_app/train/runs/
+web_app/train/*.log
